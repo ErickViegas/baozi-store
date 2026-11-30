@@ -36,7 +36,6 @@ mvn spring-boot:run -Dspring-boot.run.profiles=mysql
 // POST /pedidos
 { "clienteId": 1, "produtoId": 1, "quantidade": 5 }
 ```
-A coleção do Postman está em `postman/Baozi-Store.postman_collection.json` (Import no Postman).
 
 ## Estrutura
 ```
